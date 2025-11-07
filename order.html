@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartKiller Bakery | Order Page</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+  <header>
+    <h1>SmartKiller  <span>Bakery</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>🍰 Our Delicious Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="./img/milk-bread.jpg" alt="Chocolate Cake">
+        <h3>bread</h3>
+        <p>Rich and creamy chocolate layered cake.</p>
+        <div class="price">₦1,500</div>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="./img/Beef-Shawarma-Recipe.jpg" alt="Vanilla Cupcake">
+        <h3>shawarma</h3>
+        <p>Soft vanilla cupcakes with buttercream frosting.</p>
+        <div class="price">₦2,200</div>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="./img/hand bugger.jpg" alt="Fresh Bread">
+        <h3>cookies</h3>
+        <p>Oven-baked golden crust bread loaf.</p>
+        <div class="price">₦1000</div>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <h2>🛒 Checkout</h2>
+    <div class="checkout">
+      <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Delivery Address</label>
+        <textarea placeholder="Enter your delivery address" required></textarea>
+
+        <label>Delivery Date</label>
+        <input type="date" required>
+
+        <label>Payment Method</label>
+        <select>
+          <option>Pay on Delivery</option>
+          <option>Online Payment</option>
+        </select>
+
+        <button type="submit">Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 SmartKiller Bakery | Fresh Taste, Every Bite 🍞
+  </footer>
+
+</body>
+</html>

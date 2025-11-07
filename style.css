@@ -1,0 +1,196 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    min-height: 90vh;
+    width: 100%;
+    background: rgb(85, 84, 84);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 5%;
+    background: rgb(6, 6, 58);
+    height: 60px;
+    color: white;
+    position: fixed;
+    width: 100%;
+}
+.nav_link{
+    margin-right: 15%;
+}
+.nav_link ul li{
+    display: inline-flex;
+    list-style: none;
+    padding: 6px 16px;
+
+}
+.nav_link ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.nav_link ul li a:hover{
+    border-bottom:1px solid red;
+    transform: translateY(-2px);
+}
+h1{
+    text-transform: capitalize;
+    font-size: 35px;
+    color: red;
+}
+h1 span{
+    color: aqua;
+    font-style: oblique;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+.header_text{
+    display:block ;
+    text-align: center;
+    color: white;
+}
+h2{
+    text-transform: capitalize;
+    color: red;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2 span{
+    font-style: oblique;
+    color: aqua;
+}
+.header_link{
+    margin-top: 25px;
+}
+.header_link a{
+      padding: 10px;
+      text-decoration: none;
+      background: red;
+      border-radius: 15px;
+      text-transform: capitalize;
+      color: white;
+}
+.header_link a:hover{
+    background: white;
+    color: red;
+    border: 1px solid black;
+    transform: translatex(-4px);
+}
+#service{
+    height: 100vh;
+}
+.sevice_head{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(68, 67, 67);
+}
+.sevice_head p{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.contain_service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contain_service img{
+    height: 360px;
+    width: 300px;
+    border-radius: 45px;
+    cursor: pointer;
+}
+.contain_service div{
+    margin-left: 30px;
+    padding: 20px;
+    border: 0.5px solid gray;
+    border-radius: 45px;
+}
+.contain_service div:hover{
+    transform: translateY(-4px);
+    background: linear-gradient(rgb(228, 236, 236), rgb(191, 214, 236));
+}
+h4{
+    text-align: center;
+    margin-bottom: 20px;
+}   
+#sevice{
+    height: 80vh;
+}
+.feature_text{
+    margin-top: 70px;
+    font-size: 40px;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-right:20px ;
+    border-radius: 15px;
+}
+td, th{
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: left;
+    padding: 8px;
+}
+.contain_feature{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.contain_feature img{
+    width: 300px;
+    height: 300px;
+    border-radius: 90px;
+}
+.contain_feature div{
+    margin-left: 20px;
+}
+#contact{
+     background: rgb(6, 6, 58);
+     height: 85vh;
+}
+.contact_text{
+    font-size: 50px;
+    text-align: center;
+    margin-top: 50px;
+    text-transform: capitalize;
+    color: white;
+}
+.contact_text p{
+    font-size: 17px;
+    margin-top: 10px;
+}
+.contact_contain{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    height: 50vh;
+} 
+.contact_contain h6{
+    font-size: 35px;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+    text-align: center;
+}
+.contact_contain p{
+    margin-left: 20px;
+}
